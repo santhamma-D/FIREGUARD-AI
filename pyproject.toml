@@ -1,2 +1,16 @@
+
+[project]
+name = "fireguard-ai"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "flask==3.0.3",
+    "pandas==2.2.2",
+    "numpy==1.26.4",
+    "scikit-learn==1.5.1",
+    "requests==2.32.3",
+    "python-dotenv==1.0.1"
+]
+
 [tool.vercel]
 entrypoint = "backend.app:app"
